@@ -21,8 +21,6 @@
     // Stricter Typechecking Options
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
-    "allowImportingTsExtensions": true,
-    "noEmit": true,
     "allowSyntheticDefaultImports": true,
     // Style Options
     // "noImplicitReturns": true,
